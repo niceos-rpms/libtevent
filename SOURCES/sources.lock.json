@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "tevent-0.16.2.tar.gz",
+      "gost12": "b887c1f94beb43112e54cb1b8866b9685685c83ed9c484cfc1989d15b465f78a",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "tevent-0.16.2.tar.gz",
+      "remote_url": "http://samba.org/ftp/tevent/tevent-0.16.2.tar.gz",
+      "sha256": "f0bbd29dfabbcbbce9f4718fc165410cdd4f7d8ee1f3dfc54618d4c03199cea3",
+      "size": 897447,
+      "token": "http://samba.org/ftp/tevent/tevent-0.16.2.tar.gz",
+      "wanted": "tevent-0.16.2.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libtevent",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.16.2-1",
+    "name": "libtevent",
+    "release": "1",
+    "version": "0.16.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libtevent.spec",
+    "gost12": "f6eac7fa59f36c5a17e6d1682f777ef7df1c389974945a8c96047a8baf2bdbeb",
+    "preprocessed_sha256": "0456c3e8a6e364f29cb9f89dd79cb86f5fbadd23ca72202bd5b9863196916e04",
+    "sha256": "6c23d2997bd26223f9963b4c9259697ef75b1bccf03eb70403bc37f95842c683"
+  }
+}

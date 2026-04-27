@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://tevent.samba.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "libtevent",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libtevent"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.16.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6c23d2997bd26223f9963b4c9259697ef75b1bccf03eb70403bc37f95842c683"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "1f1e71ceb361f374d118b166a73f2deff9775ffb7a4d9342a1ad944a49668769"
+        }
+      ],
+      "purl": "pkg:rpm/libtevent@0.16.2-1",
+      "type": "library",
+      "version": "0.16.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f0bbd29dfabbcbbce9f4718fc165410cdd4f7d8ee1f3dfc54618d4c03199cea3"
+        }
+      ],
+      "name": "tevent-0.16.2.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://samba.org/ftp/tevent/tevent-0.16.2.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "tevent-0.16.2.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://tevent.samba.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "libtevent",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libtevent"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.16.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6c23d2997bd26223f9963b4c9259697ef75b1bccf03eb70403bc37f95842c683"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "1f1e71ceb361f374d118b166a73f2deff9775ffb7a4d9342a1ad944a49668769"
+        }
+      ],
+      "purl": "pkg:rpm/libtevent@0.16.2-1",
+      "type": "library",
+      "version": "0.16.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,113 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libtevent:libtevent:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "docbook-xsl",
+      "doxygen",
+      "gcc",
+      "libcmocka-devel >= 1.1.3",
+      "libtalloc-devel >= 2.4.3",
+      "libxslt",
+      "make",
+      "pkgconf",
+      "python3",
+      "python3-devel",
+      "python3-talloc-devel >= 2.4.3"
+    ],
+    "Provides": [
+      "bundled(libreplace)"
+    ],
+    "Requires": [
+      "libtalloc-devel(x86-64) >= 2.4.3",
+      "libtevent(x86-64) = 0.16.2-1",
+      "python3"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libtevent@0.16.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "1f1e71ceb361f374d118b166a73f2deff9775ffb7a4d9342a1ad944a49668769",
+  "metadata_format": 2,
+  "package_dir": "libtevent",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libtevent.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "tevent-0.16.2.tar.gz",
+        "gost12": "b887c1f94beb43112e54cb1b8866b9685685c83ed9c484cfc1989d15b465f78a",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "tevent-0.16.2.tar.gz",
+        "remote_url": "http://samba.org/ftp/tevent/tevent-0.16.2.tar.gz",
+        "sha256": "f0bbd29dfabbcbbce9f4718fc165410cdd4f7d8ee1f3dfc54618d4c03199cea3",
+        "size": 897447,
+        "token": "http://samba.org/ftp/tevent/tevent-0.16.2.tar.gz",
+        "wanted": "tevent-0.16.2.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.16.2-1",
+    "gost12": "f6eac7fa59f36c5a17e6d1682f777ef7df1c389974945a8c96047a8baf2bdbeb",
+    "license": "LGPL-3.0-or-later",
+    "name_tag": "libtevent",
+    "preprocessed_sha256": "0456c3e8a6e364f29cb9f89dd79cb86f5fbadd23ca72202bd5b9863196916e04",
+    "release": "1",
+    "sha256": "6c23d2997bd26223f9963b4c9259697ef75b1bccf03eb70403bc37f95842c683",
+    "summary": "tevent event-handling library",
+    "url": "http://tevent.samba.org/",
+    "version": "0.16.2"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "samba.org",
+      "tevent.samba.org"
+    ]
+  }
+}
